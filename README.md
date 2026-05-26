@@ -64,7 +64,7 @@ https://trijayee.github.io/BookSearch/
 
 ## 📸 Project Screenshot
 
-![BookSearch Screenshot](imagesscreenshot.png)
+![BookSearch Screenshot](images/screenshot.png.png)
 
 ---
 
